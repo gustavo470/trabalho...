@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #000000, #ffffff);
+}
+
+.app {
+  width: 330px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.top p {
+  font-size: 14px;
+}
+
+.imageBox {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.imageBox img {
+  width: 230px;
+  height: 230px;
+  border-radius: 18px;
+  border: 5px solid #000000;
+  object-fit: cover;
+}
+
+.text {
+  text-align: center;
+}
+
+.text h3 {
+  color: #000000;
+}
+
+.text p {
+  color: #000000;
+  font-size: 13px;
+}
+
+.waveWrap {
+  position: relative;
+  height: 60px;
+  margin: 20px 0;
+}
+
+.wave1, .wave2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.wave1 {
+  background: #000000;
+  opacity: 0.7;
+}
+
+.wave2 {
+  background: #000000;
+  top: 10px;
+  opacity: 0.6;
+}
+
+.timeline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #000000;
+}
+
+.timeline input {
+  flex: 1;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #333;
+  border-radius: 20px;
+  padding: 12px;
+  margin-top: 12px;
+}
